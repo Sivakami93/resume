@@ -72,22 +72,6 @@ technologies</li>
 
 
 
-<section>
-<h2>Personal Projects</h2>
-<ul>
-<li><strong>PHP Jobs Scraper</strong> - Created a web scraper using PHP and Laravel to find PHP jobs from ATS such as
-greenhouse, lever and bambooHR</li>
-<li>The scraper was scheduled using a cronjob to regularly scrape jobs from ATS and
-push to MySQL</li>
-<li>Deployed as docker containers to AWS</li>
-<li><strong>Mock Web API for Unit Tests</strong> - Created a web application to host mock JSON APIs for unit testing
-</li>
-<li>User can provide input criteria based on which JSON can be generated</li>
-</ul>
-</section>
-
-
-
 
 
 
